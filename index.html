@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>小红书封面文案生成器</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>小红书封面文案生成器</h1>
+      <p class="subtitle">输入主题与风格，1 秒生成 3 条封面文案 ✨</p>
+
+      <label for="titleInput">标题关键词</label>
+      <input id="titleInput" type="text" placeholder="例如：周末杭州 2 日游" />
+
+      <label for="topicInput">主题</label>
+      <input id="topicInput" type="text" placeholder="例如：女生独自旅行攻略" />
+
+      <label for="styleSelect">风格</label>
+      <select id="styleSelect">
+        <option value="温柔治愈">温柔治愈</option>
+        <option value="清新文艺">清新文艺</option>
+        <option value="干货实用">干货实用</option>
+      </select>
+
+      <button id="generateBtn" type="button">生成文案</button>
+
+      <section class="result">
+        <h2>生成结果</h2>
+        <ul id="resultList">
+          <li>点击按钮后，这里会出现 3 条文案～</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
